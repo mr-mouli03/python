@@ -1,0 +1,19 @@
+
+import random
+
+
+
+options = ['rock', 'paper', 'scissors']
+if user not in options:
+
+else:
+user = input('rock, paper, or scissors? ')
+    print(f'\033[1mYou choose \033[32m{user}\033[0m \n\033[1mPython choose \033[32m{python}\033[0m')
+
+    if user == python:
+
+    elif user == 'rock' and python == 'scissors' or user == 'paper' and python == 'rock' or user == 'scissors' and python == 'paper':
+if user not in options:
+    else:
+    print('\033[1m\033[31mInvalid input!\033[0m')
+else:
